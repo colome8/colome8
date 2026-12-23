@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Juan Pablo Colome
 
-🎓 **Engineering and Data Science student**  
+🎓 **Engineering and Data Science Graduate**  
 Interested in understanding complex systems through data, models, and technology.
 
 ---
